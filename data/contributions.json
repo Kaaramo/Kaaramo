@@ -1,52 +1,17 @@
 {
  "user": "Kaaramo",
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "stats": {
-  "total": 4386,
-  "current_streak": 3,
+  "total": 4387,
+  "current_streak": 4,
   "longest_streak": 53,
   "best_day": {
    "date": "2026-09-07",
    "count": 175
   },
-  "active_days": 200
+  "active_days": 201
  },
  "days": [
-  {
-   "date": "2025-11-30",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-01",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-02",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-03",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-04",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-05",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-06",
-   "level": 0,
-   "count": 0
-  },
   {
    "date": "2025-12-07",
    "level": 0,
@@ -1864,6 +1829,11 @@
   },
   {
    "date": "2026-12-05",
+   "level": 1,
+   "count": 1
+  },
+  {
+   "date": "2026-12-06",
    "level": 0,
    "count": 0
   }
